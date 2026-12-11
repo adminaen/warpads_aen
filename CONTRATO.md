@@ -78,13 +78,8 @@ pessoal de aluno em `dados`.
 | `pub.gate` | `quem`; `tipo: gate` | chave em espera (Tamyres) |
 | `pub.ligado` | `status`; `tipo: ok` | chave liga |
 
-## Trecho para colar nas skills
+## Skills
 
-Substituir, na seção "Painel ao vivo" da `esteira-ads-aen`, o slug do painel por
-`4b2544c3-eb90-4a6b-b7ec-c056ecf61cf8` e acrescentar:
-
-> Cada evento leva também `acao` e `dados`, conforme o `CONTRATO.md` do repositório `warpads_aen`.
-> Gravar um evento por pequeno passo, na hora, com o conteúdo real (os ads achados, o texto da copy,
-> os cortes e camadas, os campos do pacote). O palco encena aos poucos; não é preciso fatiar o texto.
-
-Nas quatro skills chamadas, acrescentar a mesma frase na parte em que cada uma escreve no painel.
+As cinco skills já atualizadas estão em `skills/` (pasta com o `SKILL.md` e o pacote `.skill` de cada uma).
+A `esteira-ads-aen` aponta para o slug deste palco na seção "Painel ao vivo"; cada uma das outras quatro
+tem a seção "Palco ao vivo" com a própria tabela de ações. Se uma ação mudar aqui, mudar também na skill.
